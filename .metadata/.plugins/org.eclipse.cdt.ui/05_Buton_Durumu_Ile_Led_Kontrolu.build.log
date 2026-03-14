@@ -1,0 +1,10 @@
+21:36:50 **** Incremental Build of configuration Debug for project 05_Buton_Durumu_Ile_Led_Kontrolu ****
+make -j20 all 
+arm-none-eabi-size  05_Buton_Durumu_Ile_Led_Kontrolu.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4688	     12	   1572	   6272	   1880	05_Buton_Durumu_Ile_Led_Kontrolu.elf
+Finished building: default.size.stdout
+ 
+
+21:36:51 Build Finished. 0 errors, 0 warnings. (took 199ms)
+

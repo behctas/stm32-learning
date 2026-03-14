@@ -1,0 +1,10 @@
+16:39:25 **** Build of configuration Debug for project 07_ADC_konfigurasyonu ****
+make -j20 all 
+arm-none-eabi-size  07_ADC_konfigurasyonu.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8056	     12	   1644	   9712	   25f0	07_ADC_konfigurasyonu.elf
+Finished building: default.size.stdout
+ 
+
+16:39:25 Build Finished. 0 errors, 0 warnings. (took 191ms)
+

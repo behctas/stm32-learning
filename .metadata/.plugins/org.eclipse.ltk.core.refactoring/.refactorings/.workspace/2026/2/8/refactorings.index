@@ -1,0 +1,22 @@
+1771496238085	Delete resource '08_ADC_Degeri_ile_Led_Kontrolu'
+1771523775293	Delete resource '08_ADC_Degeri_ile_Led_Yakma'
+1771524023716	Delete resource '08_ADC_Degeri_ile_Led_Kontrolu'
+1771535003753	Delete resource '10_ADC_Voltaj_Oku/10_ADC_Voltaj_Oku Debug.launch'
+1771535027231	Delete 3 resources
+1771593617750	Delete resource '11_ADC_Gercek_Voltaj_Degeri/10_ADC_Voltaj_Oku Debug.launch'
+1771593625658	Delete 3 resources
+1771617959596	Delete resource '12_ADC_Dahili_Sicaklik_Sensoru/11_ADC_Gercek_Voltaj_Degeri Debug.launch'
+1771617967417	Delete 3 resources
+1771622601649	Delete resource '13_Timer_Konfigurasyonu/13_Timer_Konfigurasyonu Debug.launch'
+1771622605909	Delete 3 resources
+1771622635908	Rename resource '13_Timer_ile_Led_Kontrolu'
+1771622640285	Delete resource '14_Timer_ile_Led_Kontrolu/13_Timer_Konfigurasyonu Debug.launch'
+1771622644991	Delete 3 resources
+1771672820772	Rename resource '15_Timer_Clock_Uygulamasi'
+1771672827774	Delete 3 resources
+1771672830441	Delete resource '16_Timer_Clock_Uygulamasi/15_Timer_Interrupt Debug.launch'
+1771687076969	Delete resource '19_DMA_ADC_Interrupt'
+1771687136552	Rename resource '18_DMA_ADC2'
+1771687197525	Rename resource '19_asdad'
+1771687201439	Delete resource '19_ADC_DMA_Interrupt/18_DMA_ADC Debug.launch'
+1771687207428	Delete 3 resources

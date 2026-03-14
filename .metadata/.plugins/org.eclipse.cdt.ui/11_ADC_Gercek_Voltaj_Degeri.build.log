@@ -1,0 +1,10 @@
+16:42:05 **** Incremental Build of configuration Debug for project 11_ADC_Gercek_Voltaj_Degeri ****
+make -j20 all 
+arm-none-eabi-size  11_ADC_Gercek_Voltaj_Degeri.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8304	     12	   1660	   9976	   26f8	11_ADC_Gercek_Voltaj_Degeri.elf
+Finished building: default.size.stdout
+ 
+
+16:42:05 Build Finished. 0 errors, 0 warnings. (took 195ms)
+

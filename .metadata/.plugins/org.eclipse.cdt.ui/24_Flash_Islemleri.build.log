@@ -1,0 +1,10 @@
+17:03:07 **** Incremental Build of configuration Debug for project 24_Flash_Islemleri ****
+make -j20 all 
+arm-none-eabi-size  24_Flash_Islemleri.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5848	     44	   1572	   7464	   1d28	24_Flash_Islemleri.elf
+Finished building: default.size.stdout
+ 
+
+17:03:07 Build Finished. 0 errors, 0 warnings. (took 199ms)
+

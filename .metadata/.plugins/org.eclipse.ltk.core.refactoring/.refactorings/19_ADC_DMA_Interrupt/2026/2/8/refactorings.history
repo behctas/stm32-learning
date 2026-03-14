@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;19_ADC_DMA_Interrupt/18_DMA_ADC.ioc&apos; to &apos;19_ADC_DMA_Interrupt.ioc&apos;" description="Rename resource &apos;18_DMA_ADC.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="18_DMA_ADC.ioc" name="19_ADC_DMA_Interrupt.ioc" stamp="1771687214873" updateReferences="true"/>
+</session>

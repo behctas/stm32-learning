@@ -1,0 +1,10 @@
+16:02:37 **** Incremental Build of configuration Debug for project 10_ADC_Voltaj_Oku ****
+make -j20 all 
+arm-none-eabi-size  10_ADC_Voltaj_Oku.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10260	     12	   1652	  11924	   2e94	10_ADC_Voltaj_Oku.elf
+Finished building: default.size.stdout
+ 
+
+16:02:37 Build Finished. 0 errors, 0 warnings. (took 199ms)
+

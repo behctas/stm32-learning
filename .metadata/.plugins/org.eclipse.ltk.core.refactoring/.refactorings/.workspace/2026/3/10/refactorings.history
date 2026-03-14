@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;24_Flash_Islemleri/Debug/24_Flash_Islemleri.elf&apos;" deleteContents="false" description="Delete resource &apos;24_Flash_Islemleri/Debug/24_Flash_Islemleri.elf&apos;" element1="/24_Flash_Islemleri/Debug/24_Flash_Islemleri.elf" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1772632561105"/>
+</session>

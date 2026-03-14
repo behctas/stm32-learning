@@ -1,0 +1,10 @@
+23:58:51 **** Incremental Build of configuration Debug for project 09_ADC_Kesme_ile_Deger_Okuma ****
+make -j20 all 
+arm-none-eabi-size  09_ADC_Kesme_ile_Deger_Okuma.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8384	     12	   1644	  10040	   2738	09_ADC_Kesme_ile_Deger_Okuma.elf
+Finished building: default.size.stdout
+ 
+
+23:58:51 Build Finished. 0 errors, 0 warnings. (took 194ms)
+

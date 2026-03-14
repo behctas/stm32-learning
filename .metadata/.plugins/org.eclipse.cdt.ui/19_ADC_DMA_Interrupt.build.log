@@ -1,0 +1,10 @@
+18:47:52 **** Incremental Build of configuration Debug for project 19_ADC_DMA_Interrupt ****
+make -j20 all 
+arm-none-eabi-size  19_ADC_DMA_Interrupt.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10104	     12	   1748	  11864	   2e58	19_ADC_DMA_Interrupt.elf
+Finished building: default.size.stdout
+ 
+
+18:47:52 Build Finished. 0 errors, 0 warnings. (took 198ms)
+

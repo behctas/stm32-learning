@@ -1,0 +1,10 @@
+15:07:38 **** Incremental Build of configuration Debug for project 17_SysTick_Timer ****
+make -j20 all 
+arm-none-eabi-size  17_SysTick_Timer.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4788	     12	   1580	   6380	   18ec	17_SysTick_Timer.elf
+Finished building: default.size.stdout
+ 
+
+15:07:38 Build Finished. 0 errors, 0 warnings. (took 195ms)
+
